@@ -1,5 +1,7 @@
 # Discoteca
 
+> **Estado**: Actividad finalizada.
+
 Discoteca es un catálogo personal de música. Cada usuario guarda sus artistas y los álbumes de cada uno, con foto y portada, y puede ver la colección en tablas, en un gráfico por género o en la ficha PDF de un artista. Lo de cada usuario es privado: nadie ve el catálogo de otro.
 
 Es un proyecto de la universidad hecho en Laravel 12 y está publicado en https://laravel.helx.page.
