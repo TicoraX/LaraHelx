@@ -20,6 +20,7 @@ RUN install-php-extensions pdo_pgsql gd intl zip opcache \
     && setcap -r /usr/local/bin/frankenphp
 
 COPY docker/php/uploads.ini "$PHP_INI_DIR/conf.d/uploads.ini"
+COPY docker/php/security.ini "$PHP_INI_DIR/conf.d/security.ini"
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
 COPY composer.json composer.lock ./
